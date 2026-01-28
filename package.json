@@ -1,0 +1,51 @@
+{
+  "name": "columbina-theme",
+  "displayName": "columbina theme - genshin impact",
+  "description": "a celestial theme inspired by columbina from genshin impact, featuring ethereal blues, mystical purples, and moonlit aesthetics. available in light, dark, and high contrast variants.",
+  "version": "0.0.2",
+  "publisher": "frostmoon-dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frostmoon-dev/columbina-theme"
+  },
+  "keywords": [
+    "theme",
+    "genshin impact",
+    "columbina",
+    "the damselette",
+    "fatui",
+    "blue",
+    "purple",
+    "celestial",
+    "moon",
+    "dark theme",
+    "light theme",
+    "high contrast"
+  ],
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Columbina - Light",
+        "uiTheme": "vs",
+        "path": "./themes/columbina color theme-color-theme.json"
+      },
+      {
+        "label": "Columbina - Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/columbina-dark.json"
+      },
+      {
+        "label": "Columbina - High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/columbina-high-contrast.json"
+      }
+    ]
+  }
+}
